@@ -1,0 +1,1002 @@
+[
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_005.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_008.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_020.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_028.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_003.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_017.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_047.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_014.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_005.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_010.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_014.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_042.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_046.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_012.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_004.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_025.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_009.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_004.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_007.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_002.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_019.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_002.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_008.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_018.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_010.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_031.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_009.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_009.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_021.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_046.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_012.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_012.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_033.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_011.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_001.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_019.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_005.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_015.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_013.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_016.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_018.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_013.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_039.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_013.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_028.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_019.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_002.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_019.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_017.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_010.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_007.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_005.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_009.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_035.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_011.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_032.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_010.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_000.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_001.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_005.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_016.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_022.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_000.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_006.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_018.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_008.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_003.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_005.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_016.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_017.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_004.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_036.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_018.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_018.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_023.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_006.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_011.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_021.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_011.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_014.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_002.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_019.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_018.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_022.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_033.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_016.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_012.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_009.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_014.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_029.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_008.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_025.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_006.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_030.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_048.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_044.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_041.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_040.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_020.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_008.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_038.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_015.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_015.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_039.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_001.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_011.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_007.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_017.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_003.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_004.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_037.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_043.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_017.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_000.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_001.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_047.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_038.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_004.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_003.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_049.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_004.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_014.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_041.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_012.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_014.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_026.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_002.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_049.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_026.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_032.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_044.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_045.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_013.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_003.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_010.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_012.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_015.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_001.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_007.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_034.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_009.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_009.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_015.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_031.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_001.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_006.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_016.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_036.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_019.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_017.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_005.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_000.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_030.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_048.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_000.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_015.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_010.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_004.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_035.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_006.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_042.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_011.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_027.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_045.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_013.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_000.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_024.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_002.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_040.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_007.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_019.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_006.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_017.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_024.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_029.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_015.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_006.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_008.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_001.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_013.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_016.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_012.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_034.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_employer_008.pdf",
+    "label": 1,
+    "doc_type": "fraud_mismatch"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_007.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_013.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_043.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_037.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_round_016.pdf",
+    "label": 1,
+    "doc_type": "fraud_numbers"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_011.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_007.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_002.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_003.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_tense_010.pdf",
+    "label": 1,
+    "doc_type": "fraud_tense"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_bank_027.pdf",
+    "label": 0,
+    "doc_type": "bank_statement"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_meta_003.pdf",
+    "label": 1,
+    "doc_type": "fraud_anomaly"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_018.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\fraud_dates_014.pdf",
+    "label": 1,
+    "doc_type": "fraud_dates"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_023.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  },
+  {
+    "path": "C:\\Users\\Dhanush\\trustnet\\backend\\app\\evaluation\\test_docs\\clean_salary_000.pdf",
+    "label": 0,
+    "doc_type": "salary_slip"
+  }
+]

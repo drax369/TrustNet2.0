@@ -1,0 +1,28 @@
+{
+  "registered_companies": [
+    {"name": "Infosys Limited", "cin": "L85110KA1981PLC013115", "status": "Active", "gst_registered": true},
+    {"name": "Tata Consultancy Services Limited", "cin": "L22210MH1995PLC084781", "status": "Active", "gst_registered": true},
+    {"name": "Wipro Limited", "cin": "L32102KA1945PLC020800", "status": "Active", "gst_registered": true},
+    {"name": "HCL Technologies Limited", "cin": "L74140DL1991PLC046369", "status": "Active", "gst_registered": true},
+    {"name": "Tech Mahindra Limited", "cin": "L64200MH1986PLC041370", "status": "Active", "gst_registered": true},
+    {"name": "Cognizant Technology Solutions India Pvt Ltd", "cin": "U72200TN1994PTC026551", "status": "Active", "gst_registered": true},
+    {"name": "Capgemini Technology Services India Limited", "cin": "U72200PN2004PLC125469", "status": "Active", "gst_registered": true},
+    {"name": "Accenture Solutions Private Limited", "cin": "U74140MH1989PTC051165", "status": "Active", "gst_registered": true},
+    {"name": "Reliance Industries Limited", "cin": "L17110MH1973PLC019786", "status": "Active", "gst_registered": true},
+    {"name": "HDFC Bank Limited", "cin": "L65920MH1994PLC080618", "status": "Active", "gst_registered": true},
+    {"name": "ICICI Bank Limited", "cin": "L65190GJ1994PLC021012", "status": "Active", "gst_registered": true},
+    {"name": "State Bank of India", "cin": "L99999MH1955GOI028000", "status": "Active", "gst_registered": true},
+    {"name": "Canara Bank", "cin": "L85110KA1906SGC001531", "status": "Active", "gst_registered": true},
+    {"name": "Larsen and Toubro Limited", "cin": "L99999MH1946PLC004768", "status": "Active", "gst_registered": true},
+    {"name": "Mahindra and Mahindra Limited", "cin": "L65990MH1945PLC004558", "status": "Active", "gst_registered": true},
+    {"name": "Bajaj Finance Limited", "cin": "L65910MH1987PLC042961", "status": "Active", "gst_registered": true},
+    {"name": "Axis Bank Limited", "cin": "L65110GJ1993PLC020769", "status": "Active", "gst_registered": true},
+    {"name": "Asian Paints Limited", "cin": "L24220MH1945PLC004598", "status": "Active", "gst_registered": true},
+    {"name": "Hindustan Unilever Limited", "cin": "L15140MH1933PLC002030", "status": "Active", "gst_registered": true},
+    {"name": "Maruti Suzuki India Limited", "cin": "L34103DL1981PLC011375", "status": "Active", "gst_registered": true}
+  ],
+  "dissolved_companies": [
+    {"name": "QuickCash Solutions Pvt Ltd", "cin": "U99999XX0000PTC000001", "status": "Struck Off", "gst_registered": false},
+    {"name": "FastGrow Enterprises", "cin": "U99999XX0000PTC000002", "status": "Struck Off", "gst_registered": false}
+  ]
+}
